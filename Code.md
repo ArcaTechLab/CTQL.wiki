@@ -12,5 +12,7 @@ string query = "table_data col1 col3 col4 = 'test' and col5 ~ 'abc' or col5 ~ 'c
 
 //Transformed SQL query
 string sql = engine.CTQL_SQL(query);
+
+//Lets see what the result is
 Console.WriteLine(sql);
 ```
